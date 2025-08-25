@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_holiday_wizard_form" model="ir.ui.view">
+        <field name="name">holiday.wizard.form</field>
+        <field name="model">holiday.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Update Holiday">
+                <group>
+                    <group string="New Holiday Date">
+                        <field name="new_holiday_date"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_update_all_holidays" string="Update All" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_holiday_wizard" model="ir.actions.act_window">
+        <field name="name">Update Global Holiday Date</field>
+        <field name="res_model">holiday.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="view_holiday_wizard_form"/>
+    </record>
+
+    <menuitem 
+        id="menu_holiday_wizard" 
+        name="Update Holiday Date" 
+        parent="contacts.res_partner_menu_config"
+        action="action_holiday_wizard"
+        sequence="7"
+        groups="base.group_system"/>
+
+</odoo>

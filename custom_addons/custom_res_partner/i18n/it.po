@@ -1,0 +1,154 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* custom_res_partner
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20250819\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-25 07:40+0000\n"
+"PO-Revision-Date: 2025-08-25 07:40+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_partner__enable_holiday
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_users__enable_holiday
+msgid "Enable Holiday"
+msgstr "Abilita Festività"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_holiday_wizard_form
+msgid "Cancel"
+msgstr "Annulla"
+
+#. module: custom_res_partner
+#: model:ir.model.fields.selection,name:custom_res_partner.selection__res_partner__leave_type__full_day
+msgid "Full Day"
+msgstr "Giornata Intera"
+
+#. module: custom_res_partner
+#: model:ir.model.fields.selection,name:custom_res_partner.selection__res_partner__leave_type__half_day
+msgid "Half Day"
+msgstr "Mezza Giornata"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_partner__holiday_date
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_users__holiday_date
+msgid "Holiday Date"
+msgstr "Data Festività"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_res_partner_form_custom
+msgid "Holiday Information"
+msgstr "Informazioni Festività"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_res_partner_form_custom
+msgid "Holiday Settings"
+msgstr "Impostazioni Festività"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_partner__leave_hours
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_users__leave_hours
+msgid "Leave Hours"
+msgstr "Ore di Assenza"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_partner__leave_type
+#: model:ir.model.fields,field_description:custom_res_partner.field_res_users__leave_type
+msgid "Leave Type"
+msgstr "Tipo di Assenza"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__new_holiday_date
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_holiday_wizard_form
+msgid "New Holiday Date"
+msgstr "Nuova Data Festività"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_holiday_wizard_form
+msgid "Update All"
+msgstr "Aggiorna Tutto"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_res_partner_form_custom
+msgid "Update All Holidays"
+msgstr "Aggiorna Tutte le Festività"
+
+#. module: custom_res_partner
+#: model:ir.actions.act_window,name:custom_res_partner.action_holiday_wizard
+msgid "Update Global Holiday Date"
+msgstr "Aggiorna Data Festività Globale"
+
+#. module: custom_res_partner
+#: model_terms:ir.ui.view,arch_db:custom_res_partner.view_holiday_wizard_form
+msgid "Update Holiday"
+msgstr "Aggiorna Festività"
+
+#. module: custom_res_partner
+#: model:ir.actions.server,name:custom_res_partner.ir_cron_update_holiday_ir_actions_server
+#: model:ir.ui.menu,name:custom_res_partner.menu_holiday_wizard
+msgid "Update Holiday Date"
+msgstr "Aggiorna Data Festività"
+
+#. module: custom_res_partner
+#: model:ir.model,name:custom_res_partner.model_holiday_wizard
+msgid "Wizard to set holiday date for all partners"
+msgstr "Procedura guidata per impostare la data di festività per tutti i partner"
+
+#. module: custom_res_partner
+#. odoo-python
+#: code:addons/custom_res_partner/wizard/holiday_wizard.py:0
+msgid "✅ Update Successful"
+msgstr "✅ Aggiornamento Riuscito"
+
+#. module: custom_res_partner
+#. odoo-python
+#: code:addons/custom_res_partner/wizard/holiday_wizard.py:0
+msgid "Holiday date updated for %d contacts"
+msgstr "Data festività aggiornata per %s contatti"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__create_date
+msgid "Created on"
+msgstr "Creato il"
+
+#. module: custom_res_partner
+#: model:ir.module.category,description:custom_res_partner.module_category_custom_holidays
+msgid "Custom Holiday Management Features"
+msgstr "Funzionalità di Gestione Festività Personalizzate"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__display_name
+msgid "Display Name"
+msgstr "Nome Visualizzato"
+
+#. module: custom_res_partner
+#: model:ir.module.category,name:custom_res_partner.module_category_custom_holidays
+msgid "Holiday Management"
+msgstr "Gestione Festività"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__id
+msgid "ID"
+msgstr "ID"
+
+#. module: custom_res_partner
+#: model:ir.model.fields,field_description:custom_res_partner.field_holiday_wizard__write_date
+msgid "Last Updated on"
+msgstr "Ultimo Aggiornamento il"
+
+#. module: custom_res_partner
+#: model:res.groups,name:custom_res_partner.group_system_holiday_access
+msgid "System: Holiday Access"
+msgstr "Sistema: Accesso Festività"

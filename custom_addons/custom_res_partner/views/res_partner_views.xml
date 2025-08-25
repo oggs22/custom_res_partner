@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_res_partner_form_custom" model="ir.ui.view">
+        <field name="name">res.partner.form.custom.holiday</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Holiday Information">
+
+                    <group string="" groups="base.group_system">
+                        <div class="oe_button_box">
+                            <button 
+                                name="%(custom_res_partner.action_holiday_wizard)d"
+                                string="Update All Holidays"
+                                type="action"
+                                class="btn-primary"
+                                groups="base.group_system"/>
+                        </div>
+                    </group>
+                    
+                    <group string="Holiday Information">
+                        <field name="holiday_date"/>
+                        <field name="leave_type" groups="base.group_system"/>
+                        <field name="enable_holiday" groups="base.group_system"/>
+                        <field name="leave_type" readonly="1" groups="!base.group_system"/>
+                        <field name="enable_holiday" readonly="1" groups="!base.group_system"/>
+                        <field name="leave_hours" readonly="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
